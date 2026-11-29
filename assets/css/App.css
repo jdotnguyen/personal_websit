@@ -23,6 +23,7 @@
   --dex-text: #ffce4b;
   --jic-text: #8ab4f8;
   --sweep-text: #b3a8ff;
+  --deck-text: #ffb27a;
   --music-text: #ff8095;
   --cozy-text: #8fe39a;
   --glow: 0.55;
@@ -34,6 +35,7 @@
   --dex: #ffce4b;
   --jic: #8ab4f8;
   --sweep: #8b7cff;
+  --deck: #ff8a3d;
   --music: #ff4d6d;
   --cozy: #5cc46a;
   --ambient: var(--tail);
@@ -51,6 +53,7 @@ body[data-ambient="car"] { --ambient: var(--car); }
 body[data-ambient="dex"] { --ambient: var(--dex); }
 body[data-ambient="jic"] { --ambient: var(--jic); }
 body[data-ambient="sweep"] { --ambient: var(--sweep); }
+body[data-ambient="deck"] { --ambient: var(--deck); }
 body[data-ambient="music"] { --ambient: var(--music); }
 body[data-ambient="cozy"] { --ambient: var(--cozy); }
 body[data-ambient="ice"] { --ambient: var(--ice); }
@@ -307,7 +310,7 @@ body[data-ambient="station"] { --ambient: #67c8bf; }
 .station__sound span { display: block; color: var(--ink-2); font-size: .8rem; font-weight: 400; }
 .station audio { display: block; max-width: 100%; height: 36px; }
 
-/* Desktop app window around a screenshot (Sweep, Music) */
+/* Desktop app window around a screenshot (agent-deck, Sweep, Music) */
 .appwin {
   --bar: #f3f3f5;
   --bar-ink: #1f2430;
@@ -415,7 +418,8 @@ body[data-ambient="station"] { --ambient: #67c8bf; }
 .project--car::before { background: radial-gradient(60% 50% at 50% 35%, rgba(47, 123, 255, 0.16), transparent 70%); }
 .project--dex::before { background: radial-gradient(40% 60% at 78% 50%, rgba(255, 206, 75, 0.1), transparent 70%); }
 .project--jic::before { background: radial-gradient(40% 60% at 22% 50%, rgba(138, 180, 248, 0.12), transparent 70%); }
-.project--sweep::before { background: radial-gradient(45% 60% at 35% 50%, rgba(139, 124, 255, 0.14), transparent 70%); }
+.project--sweep::before { background: radial-gradient(45% 60% at 65% 50%, rgba(139, 124, 255, 0.14), transparent 70%); }
+.project--deck::before { background: radial-gradient(45% 60% at 35% 50%, rgba(255, 138, 61, 0.12), transparent 70%); }
 .project--music::before { background: radial-gradient(45% 60% at 65% 45%, rgba(255, 77, 109, 0.12), transparent 70%); }
 .project--cozy::before { background: radial-gradient(45% 60% at 65% 45%, rgba(92, 196, 106, 0.12), transparent 70%); }
 
@@ -434,6 +438,7 @@ body[data-ambient="station"] { --ambient: #67c8bf; }
 .project--dex .project__title { color: var(--dex-text); }
 .project--jic .project__title { color: var(--jic-text); }
 .project--sweep .project__title { color: var(--sweep-text); }
+.project--deck .project__title { color: var(--deck-text); }
 .project--music .project__title { color: var(--music-text); }
 .project--cozy .project__title { color: var(--cozy-text); }
 
@@ -474,6 +479,7 @@ body[data-ambient="station"] { --ambient: #67c8bf; }
 .project--dex .facts li::before { background: var(--dex); opacity: 1; }
 .project--jic .facts li::before { background: var(--jic); opacity: 1; }
 .project--sweep .facts li::before { background: var(--sweep); opacity: 1; }
+.project--deck .facts li::before { background: var(--deck); opacity: 1; }
 .project--music .facts li::before { background: var(--music); opacity: 1; }
 .project--cozy .facts li::before { background: var(--cozy); opacity: 1; }
 
