@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/App.css?v=13">
+    <link rel="stylesheet" href="assets/css/App.css?v=14">
     <script src="assets/js/App.js?v=11" defer></script>
   </head>
   <body data-ambient="ice">
@@ -58,7 +58,7 @@
           <header class="work__head">
             <h2 id="work-heading" class="section-title">Side projects</h2>
             <p class="work__intro">
-              Step inside a deep-sea research station, see how a disk cleaner explains every folder before you delete it, and browse the rest of what I build after hours.
+              Step inside a deep-sea research station, see the workspace I run my coding agents in, find out how a disk cleaner explains every folder before you delete it, and browse the rest of what I build after hours.
             </p>
           </header>
         </div>
@@ -98,9 +98,52 @@
           </div>
         </article>
 
+        <!-- Project: agent-deck -->
+        <article id="agent-deck" class="project project--deck feature" aria-labelledby="deck-title" data-ambient-zone="deck">
+          <div class="wrap feature__layout feature__layout--flip">
+            <div class="feature__copy">
+              <p class="feature__kicker">Open-source desktop app &middot; Windows</p>
+              <h3 id="deck-title" class="project__title">agent-deck</h3>
+              <p class="project__tagline">One window for every coding agent I have running.</p>
+              <div class="prose">
+                <p>agent-deck runs Claude Code, Codex and Antigravity sessions side by side in vertical tabs, grouped by repo. Each tab shows whether its agent is working, waiting on you, or done, so you can tell which one needs you without clicking through all of them.</p>
+                <p>Close the app or restart the PC, and every tab comes back in the same folder, picking up the conversation it was in.</p>
+              </div>
+              <ul class="facts">
+                <li><strong>Live status</strong> from Claude Code’s own events, without touching your Claude settings files</li>
+                <li><strong>Quota at a glance</strong>: 5-hour and weekly limits for each agent, plus a context meter per tab</li>
+                <li><strong>Keyboard first</strong>: Ctrl+K to jump to any tab, project or action</li>
+                <li><strong>Session restore</strong> across restarts, with each conversation resumed in the right folder</li>
+              </ul>
+              <p class="project__links">
+                <a class="link" href="https://github.com/jdotnguyen/agent-deck" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
+                <span class="project__stack">Tauri 2, Rust, Svelte 5, xterm.js</span>
+              </p>
+            </div>
+            <figure class="feature__viewer" data-viewer>
+              <div class="appwin appwin--dark">
+                <div class="appwin__bar" aria-hidden="true">
+                  <span>agent-deck</span>
+                  <span class="appwin__controls"><i>&#x2013;</i><i>&#x25A1;</i><i>&#x2715;</i></span>
+                </div>
+                <img data-viewer-img src="assets/img/work/agent-deck-main.webp" width="1400" height="860" loading="lazy" alt="agent-deck with four repo groups of tabs in the left rail, each showing a status icon, a Claude Code session in the main pane, and usage meters for three agents at the bottom of the rail.">
+              </div>
+              <figcaption>
+                <p class="feature__caption">Running against a simulated backend</p>
+                <div class="choices" role="group" aria-label="Choose an agent-deck screen" hidden>
+                  <button type="button" aria-pressed="true" data-src="assets/img/work/agent-deck-main.webp" data-alt="agent-deck with four repo groups of tabs in the left rail, each showing a status icon, a Claude Code session in the main pane, and usage meters for three agents at the bottom of the rail." data-description="Tabs grouped by repo and branch. Each one shows its agent’s status, and the bottom of the rail shows how much quota each agent has left.">Workspace</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/agent-deck-palette.webp" data-alt="The command palette open over the workspace, listing every tab with its agent and project, followed by actions to open a new tab in a group." data-description="Ctrl+K jumps to any tab, group, recent project or action without leaving the keyboard.">Command palette</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/agent-deck-picker.webp" data-alt="The New tab dialog: a choice of Claude Code, Codex or Antigravity, then the project, group, model and effort to start with." data-description="Pick an agent, a project, and optionally a model and effort level. The new tab joins its repo’s group on its own.">New tab</button>
+                </div>
+                <p class="feature__description" data-viewer-desc aria-live="polite">Tabs grouped by repo and branch. Each one shows its agent’s status, and the bottom of the rail shows how much quota each agent has left.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
         <!-- Project: Sweep -->
         <article id="sweep" class="project project--sweep feature" aria-labelledby="sweep-title" data-ambient-zone="sweep">
-          <div class="wrap feature__layout feature__layout--flip">
+          <div class="wrap feature__layout">
             <div class="feature__copy">
               <p class="feature__kicker">Open-source desktop app &middot; Windows</p>
               <h3 id="sweep-title" class="project__title">Sweep</h3>
