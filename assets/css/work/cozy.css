@@ -1,0 +1,4 @@
+/* Cozy Does It: a plain frame around in-game captures */
+
+.game__frame { background: #6fc35c; }
+.game__frame img { width: 100%; aspect-ratio: 1400 / 860; object-fit: cover; }

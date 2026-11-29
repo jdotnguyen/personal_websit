@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/App.css?v=11">
-    <script src="assets/js/App.js?v=10" defer></script>
+    <link rel="stylesheet" href="assets/css/App.css?v=13">
+    <script src="assets/js/App.js?v=11" defer></script>
   </head>
   <body data-ambient="ice">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -58,15 +58,15 @@
           <header class="work__head">
             <h2 id="work-heading" class="section-title">Side projects</h2>
             <p class="work__intro">
-              Step inside a deep-sea research station, try a dashboard designed for touch, build a Pokémon team, or explore an accessible component library.
+              Step inside a deep-sea research station, see how a disk cleaner explains every folder before you delete it, and browse the rest of what I build after hours.
             </p>
           </header>
         </div>
 
-        <article id="thalassa" class="project station" aria-labelledby="station-title" data-ambient-zone="station">
-          <div class="wrap station__layout">
-            <div class="station__copy">
-              <p class="station__kicker">First-person survival horror</p>
+        <article id="thalassa" class="project station feature" aria-labelledby="station-title" data-ambient-zone="station">
+          <div class="wrap feature__layout">
+            <div class="feature__copy">
+              <p class="feature__kicker">First-person survival horror</p>
               <h3 id="station-title" class="project__title">Thalassa</h3>
               <p class="project__tagline">You’re a security officer on a deep-sea research station. An infection has reached the crew.</p>
               <div class="prose">
@@ -77,20 +77,20 @@
                 <span class="project__stack">Three.js, TypeScript, Vite</span>
               </p>
             </div>
-            <figure class="station__viewer">
+            <figure class="feature__viewer" data-viewer>
               <div class="station__frame">
-                <img id="station-image" src="assets/img/work/thalassa-dock.webp?v=4" width="1280" height="720" alt="Overhead lights reflect off the steel dock as a guard stands by the windows.">
+                <img data-viewer-img src="assets/img/work/thalassa-dock.webp?v=4" width="1280" height="720" alt="Overhead lights reflect off the steel dock as a guard stands by the windows.">
               </div>
               <figcaption>
-                <p class="station__caption" id="station-caption">In-game capture</p>
-                <div id="station-choices" class="choices" role="group" aria-label="Choose a station view" hidden>
-                  <button type="button" aria-pressed="true" data-file="dock" data-alt="Overhead lights reflect off the steel dock as a guard stands by the windows." data-description="Flickering fixtures, alarm beacons, and a handheld flashlight change what you can see as you move through the station.">Dynamic lighting</button>
-                  <button type="button" aria-pressed="false" data-file="physics" data-alt="A pistol muzzle flash lights up the pump room." data-description="Gunfire sets hanging lamps swinging, while debris and bodies react to impacts.">Real-time physics engine</button>
-                  <button type="button" aria-pressed="false" data-file="commons" data-alt="Crew members sit at a table and stand talking in the commons." data-description="Crew conversations and station announcements play through the environment with spatial audio.">Fully voiced</button>
-                  <button type="button" aria-pressed="false" data-file="monster" data-caption="Creature rig still" data-alt="The Juggernaut hunches forward mid-stride with its jaws open." data-description="The Juggernaut shifts its weight between its hands and feet, planting each limb as it walks and roars mid-stride.">Realistic Creature Motion</button>
+                <p class="feature__caption" data-viewer-caption data-default="In-game capture">In-game capture</p>
+                <div class="choices" role="group" aria-label="Choose a station view" hidden>
+                  <button type="button" aria-pressed="true" data-src="assets/img/work/thalassa-dock.webp?v=4" data-alt="Overhead lights reflect off the steel dock as a guard stands by the windows." data-description="Flickering fixtures, alarm beacons, and a handheld flashlight change what you can see as you move through the station.">Dynamic lighting</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/thalassa-physics.webp?v=4" data-alt="A pistol muzzle flash lights up the pump room." data-description="Gunfire sets hanging lamps swinging, while debris and bodies react to impacts.">Real-time physics engine</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/thalassa-commons.webp?v=4" data-alt="Crew members sit at a table and stand talking in the commons." data-description="Crew conversations and station announcements play through the environment with spatial audio.">Fully voiced</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/thalassa-monster.webp?v=4" data-caption="Creature rig still" data-alt="The Juggernaut hunches forward mid-stride with its jaws open." data-description="The Juggernaut shifts its weight between its hands and feet, planting each limb as it walks and roars mid-stride.">Realistic Creature Motion</button>
                 </div>
-                <p class="station__description" id="station-description" aria-live="polite">Flickering fixtures, alarm beacons, and a handheld flashlight change what you can see as you move through the station.</p>
-                <p class="station__caption" id="station-model-credit" hidden>Modified <a class="link" href="https://sketchfab.com/3d-models/monster-juggernaut-a36b8b8d97ac4f68ac2759591bfcf95f">Juggernaut model by sanyaork</a> (<a class="link" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+                <p class="feature__description" data-viewer-desc aria-live="polite">Flickering fixtures, alarm beacons, and a handheld flashlight change what you can see as you move through the station.</p>
+                <p class="feature__caption" data-viewer-credit hidden>Modified <a class="link" href="https://sketchfab.com/3d-models/monster-juggernaut-a36b8b8d97ac4f68ac2759591bfcf95f">Juggernaut model by sanyaork</a> (<a class="link" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
                 <p class="station__sound">Inside the hull <span>10 seconds of station ambience</span></p>
                 <audio aria-label="Inside the hull, ten seconds of station ambience" controls preload="none" src="assets/audio/thalassa-hull.mp3"></audio>
               </figcaption>
@@ -98,200 +98,98 @@
           </div>
         </article>
 
-        <!-- Project: Car infotainment -->
-        <article id="car" class="project project--car" aria-labelledby="car-title" data-ambient-zone="car">
-          <div class="wrap">
-            <div class="project__head">
-              <h3 id="car-title" class="project__title">Car Infotainment UI</h3>
-              <p class="project__tagline">What if BMW’s iDrive NBT screen had been designed for fingers instead of a click wheel?</p>
-            </div>
-
-            <figure class="dash">
-              <div class="dash__bezel">
-                <div class="dash__screen dash__screen--live" id="dash-screen">
-                  <iframe class="dash__iframe" id="dash-frame"
-                          src="https://mellow-twilight-905663.netlify.app"
-                          width="1280" height="480"
-                          title="Car infotainment UI, live interactive demo"
-                          loading="lazy"
-                          referrerpolicy="no-referrer"
-                          allow="autoplay"></iframe>
-                </div>
-              </div>
-              <figcaption class="dash__caption">
-                Live 1280 × 480 build, scaled to fit. Tap around, or
-                <a class="link" href="https://mellow-twilight-905663.netlify.app" target="_blank" rel="noopener noreferrer">open it full screen<span class="visually-hidden"> (opens in new tab)</span></a>.
-              </figcaption>
-            </figure>
-
-            <div class="project__body project__body--split">
+        <!-- Project: Sweep -->
+        <article id="sweep" class="project project--sweep feature" aria-labelledby="sweep-title" data-ambient-zone="sweep">
+          <div class="wrap feature__layout feature__layout--flip">
+            <div class="feature__copy">
+              <p class="feature__kicker">Open-source desktop app &middot; Windows</p>
+              <h3 id="sweep-title" class="project__title">Sweep</h3>
+              <p class="project__tagline">A disk cleaner that explains what every folder is before you delete it.</p>
               <div class="prose">
-                <p>
-                  I started this years ago as a Bootstrap and jQuery sketch of my ideal car screen.
-                  Version 2 is a ground-up rewrite in plain HTML, CSS and JavaScript on a fixed
-                  1280 × 480 canvas, the size of a 10.25" automotive display. It opens from
-                  <code>file://</code> with no build step and runs on a Raspberry Pi in kiosk mode.
-                </p>
-                <p>
-                  The rules: tap targets of at least 10&nbsp;mm, one accent colour that carries all
-                  state, big glanceable numbers, and hardware keys that always get you home,
-                  even from inside CarPlay.
-                </p>
+                <p>Sweep scans your drive, shows where the space went, and tells you what each big folder actually is: what creates it, what happens if you remove it, and how to get it back.</p>
+                <p>It’s built so a wrong click can’t cost you your files. Nothing is selected for you, every cleanup goes through a review screen, and by default everything goes to the Recycle Bin.</p>
               </div>
               <ul class="facts">
-                <li><strong>One event bus</strong> keeps the native screens, split screen and CarPlay in sync</li>
-                <li><strong>Canvas maps</strong> built once into <code>Path2D</code> with Dijkstra routing over the street graph</li>
-                <li><strong>Every setting works</strong>: accent colour, units, balance pad, brightness</li>
-                <li><strong>Direct manipulation</strong>: drag the map, scrub tracks, swipe away warnings</li>
-              </ul>
-            </div>
-            <p class="project__links">
-              <a class="link" href="https://github.com/jdotnguyen/car_infotainment_ui" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
-              <span class="project__stack">Vanilla JS, Canvas, CSS <code>color-mix()</code>, Web Speech</span>
-            </p>
-          </div>
-        </article>
-
-        <!-- Project: Pokédex -->
-        <article id="dex" class="project project--dex" aria-labelledby="dex-title" data-ambient-zone="dex">
-
-          <!-- Splash -->
-          <div class="splash" id="dex-splash">
-            <svg class="splash__ball" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-              <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="5"/>
-              <path d="M4 100h60M136 100h60" stroke="currentColor" stroke-width="5"/>
-              <circle cx="100" cy="100" r="36" fill="none" stroke="currentColor" stroke-width="5"/>
-              <circle cx="100" cy="100" r="16" fill="none" stroke="currentColor" stroke-width="5"/>
-            </svg>
-            <div class="splash__art" aria-hidden="true">
-              <img class="splash__mon splash__mon--a" data-depth="1.2" data-art="6" alt="" width="220" height="220">
-              <img class="splash__mon splash__mon--b" data-depth="-0.8" data-art="25" alt="" width="180" height="180">
-              <img class="splash__mon splash__mon--c" data-depth="0.6" data-art="94" alt="" width="170" height="170">
-              <img class="splash__mon splash__mon--d" data-depth="-1.4" data-art="133" alt="" width="150" height="150">
-              <img class="splash__mon splash__mon--e" data-depth="1" data-art="9" alt="" width="160" height="160">
-            </div>
-
-            <div class="wrap splash__inner">
-              <p class="splash__kicker">Side project &middot; React Native &middot; Expo SDK 58</p>
-              <h3 id="dex-title" class="project__title splash__title">Pokédex</h3>
-              <p class="project__tagline splash__tagline">A pocket-sized Pokédex with a Pokémon of the day, a silhouette quiz and a team builder, all running on PokeAPI.</p>
-              <ul class="splash__stats" aria-label="The app at a glance">
-                <li><strong>1,000+</strong><span>Pokémon</span></li>
-                <li><strong>8</strong><span>Explore hubs</span></li>
-                <li><strong>4</strong><span>Trainer tools</span></li>
-                <li><strong>5</strong><span>Detail tabs</span></li>
-              </ul>
-              <p class="splash__cta"><a class="btn btn--light" href="#dex-phone">Try the app below</a></p>
-            </div>
-
-            <div class="splash__types" aria-hidden="true">
-              <div class="splash__track" id="dex-marquee"></div>
-            </div>
-          </div>
-
-          <div class="wrap project__row project__row--dex">
-            <div class="project__copy">
-              <div class="prose">
-                <p>
-                  Built on PokeAPI with Expo SDK 58 and Expo Router. It started as a list and a detail
-                  screen and grew into a full companion: a Home tab with a Pokémon of the day, eight
-                  Explore hubs of reference data, and four tools for planning a team.
-                </p>
-                <p>
-                  TanStack Query caches everything, so moving between hubs is instant after the first
-                  load. On iOS 26 the tab bar is the native floating Liquid Glass; on Android it’s
-                  Material bottom navigation.
-                </p>
-              </div>
-              <ul class="facts">
-                <li><strong>Home</strong>: Pokémon of the day, a daily fact, recent views and favourites</li>
-                <li><strong>Explore</strong>: types, regions, moves, abilities, items, berries, TMs and natures</li>
-                <li><strong>Tools</strong>: team matchups, stat calculator, silhouette quiz and compare</li>
-                <li><strong>Detail screens</strong> with About, Stats, Evolution, Moves and Locations, plus Pokémon cries</li>
+                <li><strong>86 plain-YAML rules</strong> cover Windows, browsers, apps, games and dev tools, each with a source</li>
+                <li><strong>Five safety tiers</strong>, from Safe to Danger. System folders are protected in code, not just by rules</li>
+                <li><strong>Least privilege</strong>: a tiny separate helper asks for admin rights only for the items that need it</li>
+                <li><strong>No network requests</strong>: no telemetry, accounts or update checks</li>
               </ul>
               <p class="project__links">
-                <a class="link" href="https://github.com/jdotnguyen/pokemon_react" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
-                <span class="project__stack">React Native 0.88, Expo Router, FlashList, TanStack Query</span>
+                <a class="link" href="https://github.com/jdotnguyen/sweep" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
+                <span class="project__stack">Tauri 2, Rust, Svelte 5, TypeScript</span>
               </p>
             </div>
-
-            <div class="phone" id="dex-phone" aria-label="Interactive Pokédex app preview" role="group">
-              <div class="phone__frame">
-                <div class="phone__screen phone__screen--live">
-                  <iframe class="phone__iframe"
-                          src="https://resplendent-basbousa-a71f7d.netlify.app"
-                          title="Pokédex app, live interactive demo"
-                          loading="lazy"
-                          referrerpolicy="no-referrer"
-                          allow="autoplay"></iframe>
-                  <div class="phone__home" aria-hidden="true"></div>
+            <figure class="feature__viewer" data-viewer>
+              <div class="appwin">
+                <div class="appwin__bar" aria-hidden="true">
+                  <span>Sweep</span>
+                  <span class="appwin__controls"><i>&#x2013;</i><i>&#x25A1;</i><i>&#x2715;</i></span>
                 </div>
+                <img data-viewer-img src="assets/img/work/sweep-overview.webp" width="1400" height="860" loading="lazy" alt="The Overview screen: a usage bar for drive C, three cards totalling Safe, Safe with a cost and Caution space, and a list of the biggest folders.">
               </div>
-              <p class="phone__note">Live app, best viewed on mobile. <a class="link" href="https://resplendent-basbousa-a71f7d.netlify.app" target="_blank" rel="noopener noreferrer">Open full screen<span class="visually-hidden"> (opens in new tab)</span></a></p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project: Just In Case UI -->
-        <article id="jic" class="project project--jic" aria-labelledby="jic-title" data-ambient-zone="jic">
-          <div class="wrap">
-            <div class="project__head">
-              <h3 id="jic-title" class="project__title">Just In Case UI</h3>
-              <p class="project__tagline">An accessibility-first React component library. Yes, the name is a pun.</p>
-              <ul class="chips" aria-label="Library at a glance">
-                <li class="chip chip--live"><span class="badge">In progress</span></li>
-                <li class="chip"><strong>v0.3.0</strong></li>
-                <li class="chip"><strong>24</strong> components</li>
-                <li class="chip"><strong>0</strong> runtime dependencies</li>
-                <li class="chip"><strong>WCAG 2.2</strong> AA</li>
-              </ul>
-            </div>
-
-            <div class="project__body project__body--split project__body--tight">
-              <div class="prose">
-                <p>
-                  Every component library I’ve shipped at work taught me the same lesson: accessibility
-                  added at the end never quite fits. Just In Case UI starts there instead, with each
-                  component specced in OpenSpec before any code is written.
-                </p>
-                <p>
-                  It began with buttons, a text input and a dropdown. It’s now 24 components, from
-                  comboboxes and dialogs to pagination and toasts, each checked with axe. Instead of
-                  Storybook there’s a lightweight kitchen-sink app, running live below. Try it with
-                  only your keyboard.
-                </p>
-              </div>
-              <ul class="facts">
-                <li><strong>Primary, secondary, tertiary</strong>: solid, outlined, text. Destructive gets its own red</li>
-                <li><strong>Native elements first</strong>, then the matching WAI-ARIA pattern, with full keyboard support</li>
-                <li><strong>Contrast is tested</strong>: every colour pair in the tokens is checked in CI</li>
-                <li><strong>Calm by default</strong>: reduced motion and forced colours are both honoured</li>
-                <li><strong>One variable per decision</strong>: every colour, radius and space is a <code>--jic-*</code> token</li>
-              </ul>
-            </div>
-
-            <!-- Full kitchen-sink app -->
-            <figure class="browser" aria-labelledby="browser-cap">
-              <div class="browser__bar" aria-hidden="true">
-                <span class="browser__dots"><i></i><i></i><i></i></span>
-                <span class="browser__url">exquisite-granita-de64a7.netlify.app</span>
-              </div>
-              <iframe class="browser__frame"
-                      src="https://exquisite-granita-de64a7.netlify.app"
-                      title="Just In Case UI kitchen-sink app, live demo"
-                      loading="lazy"
-                      referrerpolicy="no-referrer"></iframe>
-              <figcaption class="browser__cap" id="browser-cap">
-                The real components, straight from the library.
+              <figcaption>
+                <p class="feature__caption">Running on a simulated drive</p>
+                <div class="choices" role="group" aria-label="Choose a Sweep screen" hidden>
+                  <button type="button" aria-pressed="true" data-src="assets/img/work/sweep-overview.webp" data-alt="The Overview screen: a usage bar for drive C, three cards totalling Safe, Safe with a cost and Caution space, and a list of the biggest folders." data-description="Where your space went, and how much of it is safe to get back, split by how much each item would cost you.">Overview</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/sweep-smart-cleanup.webp" data-alt="Smart Cleanup: temporary files and browser caches with safety badges, and an info panel explaining what the Chrome cache is." data-description="Everything Sweep recognizes, grouped by what it is. Click anything to see what it is, what creates it, and how to get it back.">Smart Cleanup</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/sweep-explorer.webp" data-alt="Explorer in the dark theme: a treemap of a user folder coloured by safety tier, above a sortable list of folders." data-description="A treemap of the drive, coloured by how safe each item is to remove.">Explorer</button>
+                  <button type="button" aria-pressed="false" data-src="assets/img/work/sweep-review.webp" data-alt="The Review before cleaning dialog: four items totalling 24.2 GB going to the Recycle Bin, with the Downloads folder waiting for an I understand checkbox." data-description="Every cleanup goes through review. Your own data needs its own “I understand” before anything moves.">Review</button>
+                </div>
+                <p class="feature__description" data-viewer-desc aria-live="polite">Where your space went, and how much of it is safe to get back, split by how much each item would cost you.</p>
               </figcaption>
             </figure>
-
-            <p class="project__links">
-              <a class="link" href="https://exquisite-granita-de64a7.netlify.app" target="_blank" rel="noopener noreferrer">Open the kitchen sink<span class="visually-hidden"> (opens in new tab)</span></a>
-              <span class="project__stack">React, TypeScript, CSS Modules, Vitest + axe, OpenSpec</span>
-            </p>
           </div>
         </article>
+
+        <!-- More projects: each card opens the project's own page -->
+        <div id="more-work" class="more" data-ambient-zone="ice">
+          <div class="wrap">
+            <h3 class="more__title">More projects</h3>
+            <ul class="cards">
+              <li>
+                <article class="card card--music">
+                  <p class="card__kicker">Desktop app</p>
+                  <h4 class="card__title"><a href="work/music.html">Music</a></h4>
+                  <p class="card__tagline">A Spotify-style Apple Music client for Windows, with listening stats and weekly discovery lists.</p>
+                  <p class="card__meta"><span>Tauri, Rust, React</span><span class="card__go" aria-hidden="true">Screens</span></p>
+                </article>
+              </li>
+              <li>
+                <article class="card card--cozy">
+                  <p class="card__kicker">Browser game</p>
+                  <h4 class="card__title"><a href="work/cozy.html">Cozy Does It</a></h4>
+                  <p class="card__tagline">A co-op town builder where you chop, build, and teach your town to run itself.</p>
+                  <p class="card__meta"><span>React Three Fiber</span><span class="card__go" aria-hidden="true">Screens</span></p>
+                </article>
+              </li>
+              <li>
+                <article class="card card--car">
+                  <p class="card__kicker">Touch UI</p>
+                  <h4 class="card__title"><a href="work/car.html">Car Infotainment UI</a></h4>
+                  <p class="card__tagline">What if BMW’s iDrive NBT screen had been designed for fingers instead of a click wheel?</p>
+                  <p class="card__meta"><span>Vanilla JS, Canvas</span><span class="card__go" aria-hidden="true">Live demo</span></p>
+                </article>
+              </li>
+              <li>
+                <article class="card card--dex">
+                  <p class="card__kicker">Mobile app</p>
+                  <h4 class="card__title"><a href="work/dex.html">Pokédex</a></h4>
+                  <p class="card__tagline">A pocket-sized Pokédex with a Pokémon of the day, a silhouette quiz and a team builder.</p>
+                  <p class="card__meta"><span>React Native, Expo</span><span class="card__go" aria-hidden="true">Live demo</span></p>
+                </article>
+              </li>
+              <li>
+                <article class="card card--jic">
+                  <p class="card__kicker">Component library</p>
+                  <h4 class="card__title"><a href="work/jic.html">Just In Case UI</a></h4>
+                  <p class="card__tagline">An accessibility-first React component library. Yes, the name is a pun.</p>
+                  <p class="card__meta"><span>React, TypeScript</span><span class="card__go" aria-hidden="true">Live demo</span></p>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <!-- Experience -->
