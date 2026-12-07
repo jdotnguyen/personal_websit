@@ -66,6 +66,59 @@
     });
   }
 
+  /* ---------------- On-demand embed previews ---------------- */
+
+  function initEmbedPreviews() {
+    document.querySelectorAll("[data-embed-preview]").forEach(function (box) {
+      var src = box.getAttribute("data-embed-src");
+      var title = box.getAttribute("data-embed-title") || "Interactive preview";
+      var stage = box.querySelector("[data-embed-stage]");
+      var gate = box.querySelector("[data-embed-gate]");
+      var loadBtn = box.querySelector("[data-embed-load]");
+      var unloadBtn = box.querySelector("[data-embed-unload]");
+      var loading = box.querySelector("[data-embed-loading]");
+      if (!src || !stage || !gate || !loadBtn) return;
+
+      var iframe = null;
+      loadBtn.hidden = false;
+
+      loadBtn.addEventListener("click", function () {
+        if (iframe) return;
+        gate.hidden = true;
+        if (loading) loading.hidden = false;
+        if (unloadBtn) unloadBtn.hidden = false;
+        box.classList.add("is-active");
+
+        iframe = document.createElement("iframe");
+        iframe.className = "station__preview-iframe";
+        iframe.title = title;
+        iframe.allow = "fullscreen; pointer-lock; autoplay; gamepad";
+        iframe.allowFullscreen = true;
+        iframe.addEventListener("load", function () {
+          if (loading) loading.hidden = true;
+          box.classList.add("is-loaded");
+        });
+        iframe.src = src;
+        stage.appendChild(iframe);
+      });
+
+      if (unloadBtn) {
+        unloadBtn.addEventListener("click", function () {
+          if (iframe) {
+            iframe.src = "about:blank";
+            iframe.remove();
+            iframe = null;
+          }
+          box.classList.remove("is-active", "is-loaded");
+          if (loading) loading.hidden = true;
+          unloadBtn.hidden = true;
+          gate.hidden = false;
+          loadBtn.focus();
+        });
+      }
+    });
+  }
+
   /* ---------------- Experience toggle ---------------- */
 
   function initExperienceToggle() {
@@ -86,6 +139,7 @@
     initHeader();
     initAmbient();
     initViewers();
+    initEmbedPreviews();
     initExperienceToggle();
   }
 

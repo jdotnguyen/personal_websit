@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/App.css?v=14">
-    <script src="assets/js/App.js?v=11" defer></script>
+    <link rel="stylesheet" href="assets/css/App.css?v=15">
+    <script src="assets/js/App.js?v=12" defer></script>
   </head>
   <body data-ambient="ice">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -73,6 +73,7 @@
                 <p>I built the station from a modular kit in Three.js. The same steel walls enclose the dock and the crew quarters. Light, surface wear, and the sounds coming through the hull give each room its own character.</p>
               </div>
               <p class="project__links">
+                <a class="link" href="https://creative-faloodeh-274a71.netlify.app" target="_blank" rel="noopener noreferrer">Play live build<span class="visually-hidden"> (opens in new tab)</span></a>
                 <a class="link" href="https://github.com/jdotnguyen/js-fps" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
                 <span class="project__stack">Three.js, TypeScript, Vite</span>
               </p>
@@ -95,6 +96,50 @@
                 <audio aria-label="Inside the hull, ten seconds of station ambience" controls preload="none" src="assets/audio/thalassa-hull.mp3"></audio>
               </figcaption>
             </figure>
+          </div>
+          <div id="thalassa-preview" class="wrap station__preview-wrap">
+            <div class="station__preview" data-embed-preview data-embed-src="https://creative-faloodeh-274a71.netlify.app" data-embed-title="Thalassa playable browser build">
+              <div class="station__preview-bar">
+                <span class="station__preview-label">
+                  <span class="station__preview-dot" aria-hidden="true"></span>
+                  Live build preview
+                </span>
+                <div class="station__preview-actions">
+                  <button type="button" class="station__preview-unload" data-embed-unload hidden>Unload</button>
+                  <a class="station__preview-ext" href="https://creative-faloodeh-274a71.netlify.app" target="_blank" rel="noopener noreferrer">
+                    Open in new tab<span aria-hidden="true"> &#x2197;</span><span class="visually-hidden"> (opens in new tab)</span>
+                  </a>
+                </div>
+              </div>
+              <div class="station__preview-stage" data-embed-stage>
+                <div class="station__preview-gate" data-embed-gate>
+                  <img class="station__preview-bg" src="assets/img/work/thalassa-dock.webp?v=4" alt="" aria-hidden="true" loading="lazy">
+                  <div class="station__preview-scrim" aria-hidden="true"></div>
+                  <div class="station__preview-card">
+                    <span class="station__preview-badge" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" focusable="false"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                    </span>
+                    <h4 class="station__preview-title">Play Thalassa in the browser</h4>
+                    <p class="station__preview-note">
+                      Not loaded by default — this is a heavy 3D WebGL build with full physics, lighting, and spatial audio. Best on desktop with a mouse and keyboard.
+                    </p>
+                    <div class="station__preview-cta">
+                      <button type="button" class="btn station__play-btn" data-embed-load hidden>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                        Load &amp; play preview
+                      </button>
+                      <a class="btn btn--ghost" href="https://creative-faloodeh-274a71.netlify.app" target="_blank" rel="noopener noreferrer">
+                        Open full screen<span class="visually-hidden"> (opens in new tab)</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="station__preview-loading" data-embed-loading hidden aria-live="polite">
+                  <span class="station__preview-spinner" aria-hidden="true"></span>
+                  <span>Loading Thalassa&hellip;</span>
+                </div>
+              </div>
+            </div>
           </div>
         </article>
 
